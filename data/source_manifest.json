@@ -1,0 +1,8 @@
+{
+  "title": "FANToM",
+  "version": "1.0",
+  "url": "https://storage.googleapis.com/ai2-mosaic-public/projects/fantom/fantom.tar.gz",
+  "sha256": "1d08dfa0ea474c7f83b9bc7e3a7b466eab25194043489dd618b4c5223e1253a4",
+  "member": "fantom_v1.json",
+  "context_field": "short_context"
+}

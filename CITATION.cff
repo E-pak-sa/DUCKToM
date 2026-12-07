@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Please cite DUCKToM if you use this benchmark.
+title: "DUCKToM: Distinguishing Known and Unknown Unknowns from Multi-Party Dialogue"
+type: dataset
+authors:
+  - family-names: Lee
+    given-names: Seongjun
+repository-code: "https://github.com/E-pak-sa/DUCKToM"
+
